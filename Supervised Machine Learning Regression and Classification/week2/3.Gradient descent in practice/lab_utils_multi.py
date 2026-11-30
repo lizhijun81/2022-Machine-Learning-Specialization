@@ -461,7 +461,7 @@ def run_gradient_descent(X,y,iterations=1000, alpha = 1e-6):
     # initialize parameters
     initial_w = np.zeros(n)
     initial_b = 0
-    # run gradient descent
+    # run gradient descentz
     w_out, b_out, hist_out = gradient_descent_houses(X ,y, initial_w, initial_b,
                                                compute_cost, compute_gradient_matrix, alpha, iterations)
     print(f"w,b found by gradient descent: w: {w_out}, b: {b_out:0.2f}")
